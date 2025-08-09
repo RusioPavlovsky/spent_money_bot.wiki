@@ -9,6 +9,6 @@
 
 # Как отправлять запросы в OpenAI?
 
-Документация API по ссылке: https://platform.openai.com/docs/overview
+Документация API по ссылке: https://platform.openai.com/docs/overview (Логин и пароль от личного кабинета, секретный ключ для API можно получить у ментора)
 
-Логин и пароль от личного кабинета, секретный ключ для API можно получить у ментора
+Для того, чтобы бот "понял" ответ Chat GPT, нужно заставить Chat GPT отвечать в едином формате, например, JSON. Это также описано в документации https://platform.openai.com/docs/guides/structured-outputs
